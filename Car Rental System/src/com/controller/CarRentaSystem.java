@@ -13,6 +13,7 @@ public class CarRentaSystem {
 	Map<Integer, Car> reservation = new HashMap<Integer, Car>();
 
 	int count = 1;
+	
 
 	public CarRentaSystem() {
 		super();
